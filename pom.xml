@@ -320,11 +320,11 @@
                 </exclusions>
             </dependency>
             
-            <!-- Curator Zookeeper Utilities -->
+            <!-- Curator Zookeeper Utilities (Apache Curator, migrated from Netflix Curator) -->
             <dependency>
-                <groupId>com.netflix.curator</groupId>
+                <groupId>org.apache.curator</groupId>
                 <artifactId>curator-framework</artifactId>
-                <version>1.0.1</version>
+                <version>5.7.1</version>
             </dependency>
             
             <!-- Codahale Metrics -->
